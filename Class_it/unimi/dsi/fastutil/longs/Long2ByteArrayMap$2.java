@@ -1,0 +1,64 @@
+package it.unimi.dsi.fastutil.longs;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/longs/Long2ByteArrayMap$2.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class Long2ByteArrayMap$2 extends it.unimi.dsi.fastutil.bytes.AbstractByteCollection {
+
+    // ========== ПОЛЯ ==========
+    final it.unimi.dsi.fastutil.longs.Long2ByteArrayMap this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    Long2ByteArrayMap$2(it.unimi.dsi.fastutil.longs.Long2ByteArrayMap arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.bytes.AbstractByteCollection.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean contains(byte arg0) {
+        // Байткод инструкций: 5
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap.containsValue
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public it.unimi.dsi.fastutil.bytes.ByteIterator iterator() {
+        // Байткод инструкций: 5
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap$2$1.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public int size() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap.access$000
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public void clear() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap.clear
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.util.Iterator iterator() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2ByteArrayMap$2.iterator
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

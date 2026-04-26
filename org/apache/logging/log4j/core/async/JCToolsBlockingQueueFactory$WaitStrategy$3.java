@@ -1,0 +1,26 @@
+package org.apache.logging.log4j.core.async;
+
+// Декомпилировано с демаппингом из: org/apache/logging/log4j/core/async/JCToolsBlockingQueueFactory$WaitStrategy$3.class
+// Версия Java: 51
+// Обфусцированные имена заменены на читаемые
+
+final class JCToolsBlockingQueueFactory$WaitStrategy$3 implements org.apache.logging.log4j.core.async.JCToolsBlockingQueueFactory$Idle {
+
+    // ========== МЕТОДЫ ==========
+
+    JCToolsBlockingQueueFactory$WaitStrategy$3() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.lang.Object.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public int idle(int arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: java.util.concurrent.locks.LockSupport.parkNanos
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+}

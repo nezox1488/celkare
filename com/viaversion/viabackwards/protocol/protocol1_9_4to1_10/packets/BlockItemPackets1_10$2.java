@@ -1,0 +1,29 @@
+package com.viaversion.viabackwards.protocol.protocol1_9_4to1_10.packets;
+
+// Декомпилировано с демаппингом из: com/viaversion/viabackwards/protocol/protocol1_9_4to1_10/packets/BlockItemPackets1_10$2.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class BlockItemPackets1_10$2 extends com.viaversion.viaversion.api.protocol.remapper.PacketRemapper {
+
+    // ========== ПОЛЯ ==========
+    final com.viaversion.viabackwards.protocol.protocol1_9_4to1_10.packets.BlockItemPackets1_10 this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    BlockItemPackets1_10$2(com.viaversion.viabackwards.protocol.protocol1_9_4to1_10.packets.BlockItemPackets1_10 arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: com.viaversion.viaversion.api.protocol.remapper.PacketRemapper.<init>
+        // Доступ к полям: com.viaversion.viabackwards.protocol.protocol1_9_4to1_10.packets.BlockItemPackets1_10$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public void registerMap() {
+        // Байткод инструкций: 7
+        // Вызовы методов: com.viaversion.viabackwards.protocol.protocol1_9_4to1_10.packets.BlockItemPackets1_10$2$1.<init>, com.viaversion.viabackwards.protocol.protocol1_9_4to1_10.packets.BlockItemPackets1_10$2.handler
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

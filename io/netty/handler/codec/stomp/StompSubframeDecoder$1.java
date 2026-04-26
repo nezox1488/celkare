@@ -1,0 +1,14 @@
+package io.netty.handler.codec.stomp;
+
+// Декомпилировано с демаппингом из: io/netty/handler/codec/stomp/StompSubframeDecoder$1.class
+// Версия Java: 50
+// Обфусцированные имена заменены на читаемые
+
+class StompSubframeDecoder$1 {
+
+    // ========== ПОЛЯ ==========
+    static final int[] $SwitchMap$io$netty$handler$codec$stomp$StompSubframeDecoder$State;
+
+    // ========== МЕТОДЫ ==========
+
+}

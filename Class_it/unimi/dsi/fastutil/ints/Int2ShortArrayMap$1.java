@@ -1,0 +1,73 @@
+package it.unimi.dsi.fastutil.ints;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/ints/Int2ShortArrayMap$1.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class Int2ShortArrayMap$1 extends it.unimi.dsi.fastutil.ints.AbstractIntSet {
+
+    // ========== ПОЛЯ ==========
+    final it.unimi.dsi.fastutil.ints.Int2ShortArrayMap this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    Int2ShortArrayMap$1(it.unimi.dsi.fastutil.ints.Int2ShortArrayMap arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.AbstractIntSet.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean contains(int arg0) {
+        // Байткод инструкций: 12
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.access$300
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public boolean remove(int arg0) {
+        // Байткод инструкций: 49
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.access$300, it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.access$000, it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.access$100, java.lang.System.arraycopy, it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.access$200
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public it.unimi.dsi.fastutil.ints.IntIterator iterator() {
+        // Байткод инструкций: 5
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1$1.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public int size() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.access$000
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public void clear() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap.clear
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.util.Iterator iterator() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.Int2ShortArrayMap$1.iterator
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

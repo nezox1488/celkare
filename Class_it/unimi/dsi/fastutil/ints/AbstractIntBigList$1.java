@@ -1,0 +1,104 @@
+package it.unimi.dsi.fastutil.ints;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/ints/AbstractIntBigList$1.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class AbstractIntBigList$1 implements it.unimi.dsi.fastutil.ints.IntBigListIterator {
+
+    // ========== ПОЛЯ ==========
+    long pos;
+    long last;
+    final long val$index;
+    final it.unimi.dsi.fastutil.ints.AbstractIntBigList this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    AbstractIntBigList$1(it.unimi.dsi.fastutil.ints.AbstractIntBigList arg0, long arg1) {
+        // Байткод инструкций: 16
+        // Числовые константы: -1
+        // Вызовы методов: java.lang.Object.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.val$index, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.last
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean hasNext() {
+        // Байткод инструкций: 13
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.AbstractIntBigList.size64
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public boolean hasPrevious() {
+        // Байткод инструкций: 11
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public int nextInt() {
+        // Байткод инструкций: 22
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.hasNext, java.util.NoSuchElementException.<init>, it.unimi.dsi.fastutil.ints.AbstractIntBigList.getInt
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.last
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public int previousInt() {
+        // Байткод инструкций: 22
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.hasPrevious, java.util.NoSuchElementException.<init>, it.unimi.dsi.fastutil.ints.AbstractIntBigList.getInt
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.last
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public long nextIndex() {
+        // Байткод инструкций: 3
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0L;
+    }
+
+    public long previousIndex() {
+        // Байткод инструкций: 5
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0L;
+    }
+
+    public void add(int arg0) {
+        // Байткод инструкций: 15
+        // Числовые константы: -1
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.AbstractIntBigList.add
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.last
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public void set(int arg0) {
+        // Байткод инструкций: 18
+        // Числовые константы: -1
+        // Вызовы методов: java.lang.IllegalStateException.<init>, it.unimi.dsi.fastutil.ints.AbstractIntBigList.set
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.last, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public void remove() {
+        // Байткод инструкций: 33
+        // Числовые константы: -1, -1
+        // Вызовы методов: java.lang.IllegalStateException.<init>, it.unimi.dsi.fastutil.ints.AbstractIntBigList.removeInt
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.last, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.this$0, it.unimi.dsi.fastutil.ints.AbstractIntBigList$1.pos
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

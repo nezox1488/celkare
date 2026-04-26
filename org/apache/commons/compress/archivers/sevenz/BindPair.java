@@ -1,0 +1,22 @@
+package org.apache.commons.compress.archivers.sevenz;
+
+// Декомпилировано с демаппингом из: org/apache/commons/compress/archivers/sevenz/BindPair.class
+// Версия Java: 49
+// Обфусцированные имена заменены на читаемые
+
+class BindPair {
+
+    // ========== ПОЛЯ ==========
+    long inIndex;
+    long outIndex;
+
+    // ========== МЕТОДЫ ==========
+
+    BindPair() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.lang.Object.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

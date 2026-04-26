@@ -1,0 +1,55 @@
+package switch;
+
+// Декомпилировано с демаппингом из: switch/aFm$class.class
+// Версия Java: 60
+// Обфусцированные имена заменены на читаемые
+
+public class aFm$class {
+
+    // ========== ПОЛЯ ==========
+    public java.lang.Object[] class;
+    public static java.lang.String[] volatile;
+    public static int[] float;
+    public static long[] transient;
+    public static double[] instanceof;
+    public static float[] protected;
+
+    // ========== МЕТОДЫ ==========
+
+    public aFm$class(float arg0, float arg1, float arg2) {
+        // Байткод инструкций: 45
+        // Вызовы методов: java.lang.Object.<init>, switch.aFm$class.class, java.lang.Float.valueOf, switch.MC.static, java.lang.Long.valueOf
+        // Доступ к полям: switch.aFm$class.class, switch.aFm$class.float
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public void class() {
+        // Байткод инструкций: 61
+        // Вызовы методов: java.lang.Float.valueOf, java.lang.Long.valueOf и другие...
+        // Доступ к полям: switch.aFm$class.class, switch.aFm$class.float, switch.aFm$class.protected, switch.aFm$class.transient
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public static native void volatile();
+
+    public static native void float();
+
+    public static native void transient();
+
+    public static native void instanceof();
+
+    public static native void protected();
+
+    public static native java.lang.String class(java.lang.String arg0) throws java.lang.Exception;
+
+    public static native long class(long arg0);
+
+    public static native int class(int arg0);
+
+    private static native void ntfClinit();
+
+    public static native void ntfLoader();
+
+}

@@ -1,0 +1,40 @@
+package com.google.common.collect;
+
+// Декомпилировано с демаппингом из: com/google/common/collect/MultimapBuilder$ArrayListSupplier.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+final class MultimapBuilder$ArrayListSupplier implements com.google.common.base.Supplier, java.io.Serializable {
+
+    // ========== ПОЛЯ ==========
+    private final int expectedValuesPerKey;
+
+    // ========== МЕТОДЫ ==========
+
+    MultimapBuilder$ArrayListSupplier(int arg0) {
+        // Байткод инструкций: 8
+        // Строковые константы: "expectedValuesPerKey"
+        // Вызовы методов: java.lang.Object.<init>, com.google.common.collect.CollectPreconditions.checkNonnegative
+        // Доступ к полям: com.google.common.collect.MultimapBuilder$ArrayListSupplier.expectedValuesPerKey
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.util.List get() {
+        // Байткод инструкций: 6
+        // Вызовы методов: java.util.ArrayList.<init>
+        // Доступ к полям: com.google.common.collect.MultimapBuilder$ArrayListSupplier.expectedValuesPerKey
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.Object get() {
+        // Байткод инструкций: 3
+        // Вызовы методов: com.google.common.collect.MultimapBuilder$ArrayListSupplier.get
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

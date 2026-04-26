@@ -1,0 +1,41 @@
+package it.unimi.dsi.fastutil.ints;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/ints/AbstractInt2IntMap$2$1.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class AbstractInt2IntMap$2$1 implements it.unimi.dsi.fastutil.ints.IntIterator {
+
+    // ========== ПОЛЯ ==========
+    private final it.unimi.dsi.fastutil.objects.ObjectIterator i;
+    final it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2 this$1;
+
+    // ========== МЕТОДЫ ==========
+
+    AbstractInt2IntMap$2$1(it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2 arg0) {
+        // Байткод инструкций: 12
+        // Вызовы методов: java.lang.Object.<init>, it.unimi.dsi.fastutil.ints.Int2IntMaps.fastIterator
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2$1.this$1, it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2.this$0, it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2$1.i
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public int nextInt() {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.objects.ObjectIterator.next, it.unimi.dsi.fastutil.ints.Int2IntMap$Entry.getIntValue
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2$1.i
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public boolean hasNext() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.objects.ObjectIterator.hasNext
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.AbstractInt2IntMap$2$1.i
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+}

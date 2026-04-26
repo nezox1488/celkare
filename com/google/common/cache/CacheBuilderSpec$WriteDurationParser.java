@@ -1,0 +1,27 @@
+package com.google.common.cache;
+
+// Декомпилировано с демаппингом из: com/google/common/cache/CacheBuilderSpec$WriteDurationParser.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class CacheBuilderSpec$WriteDurationParser extends com.google.common.cache.CacheBuilderSpec$DurationParser {
+
+    // ========== МЕТОДЫ ==========
+
+    CacheBuilderSpec$WriteDurationParser() {
+        // Байткод инструкций: 3
+        // Вызовы методов: com.google.common.cache.CacheBuilderSpec$DurationParser.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    protected void parseDuration(com.google.common.cache.CacheBuilderSpec arg0, long arg1, java.util.concurrent.TimeUnit arg2) {
+        // Байткод инструкций: 17
+        // Строковые константы: "expireAfterWrite already set"
+        // Вызовы методов: com.google.common.base.Preconditions.checkArgument
+        // Доступ к полям: com.google.common.cache.CacheBuilderSpec.writeExpirationTimeUnit, com.google.common.cache.CacheBuilderSpec.writeExpirationDuration
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

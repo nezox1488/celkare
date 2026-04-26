@@ -1,0 +1,29 @@
+package org.lwjgl.opengl;
+
+// Декомпилировано с демаппингом из: org/lwjgl/opengl/WGLNVFloatBuffer.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public final class WGLNVFloatBuffer {
+
+    // ========== ПОЛЯ ==========
+    public static final int WGL_FLOAT_COMPONENTS_NV = 8368;
+    public static final int WGL_BIND_TO_TEXTURE_RECTANGLE_FLOAT_R_NV = 8369;
+    public static final int WGL_BIND_TO_TEXTURE_RECTANGLE_FLOAT_RG_NV = 8370;
+    public static final int WGL_BIND_TO_TEXTURE_RECTANGLE_FLOAT_RGB_NV = 8371;
+    public static final int WGL_BIND_TO_TEXTURE_RECTANGLE_FLOAT_RGBA_NV = 8372;
+    public static final int WGL_TEXTURE_FLOAT_R_NV = 8373;
+    public static final int WGL_TEXTURE_FLOAT_RG_NV = 8374;
+    public static final int WGL_TEXTURE_FLOAT_RGB_NV = 8375;
+    public static final int WGL_TEXTURE_FLOAT_RGBA_NV = 8376;
+
+    // ========== МЕТОДЫ ==========
+
+    private WGLNVFloatBuffer() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.lang.Object.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

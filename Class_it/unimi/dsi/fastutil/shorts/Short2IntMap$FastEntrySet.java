@@ -1,0 +1,20 @@
+package it.unimi.dsi.fastutil.shorts;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/shorts/Short2IntMap$FastEntrySet.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public abstract interface Short2IntMap$FastEntrySet implements it.unimi.dsi.fastutil.objects.ObjectSet {
+
+    // ========== МЕТОДЫ ==========
+
+    public abstract it.unimi.dsi.fastutil.objects.ObjectIterator fastIterator();
+
+    public void fastForEach(java.util.function.Consumer arg0) {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.shorts.Short2IntMap$FastEntrySet.forEach
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

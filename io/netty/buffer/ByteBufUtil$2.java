@@ -1,0 +1,25 @@
+package io.netty.buffer;
+
+// Декомпилировано с демаппингом из: io/netty/buffer/ByteBufUtil$2.class
+// Версия Java: 50
+// Обфусцированные имена заменены на читаемые
+
+final class ByteBufUtil$2 implements io.netty.util.ByteProcessor {
+
+    // ========== МЕТОДЫ ==========
+
+    ByteBufUtil$2() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.lang.Object.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean process(byte arg0) {
+        // Байткод инструкций: 8
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+}

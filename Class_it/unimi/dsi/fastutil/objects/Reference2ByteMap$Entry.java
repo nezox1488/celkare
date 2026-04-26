@@ -1,0 +1,47 @@
+package it.unimi.dsi.fastutil.objects;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/objects/Reference2ByteMap$Entry.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public abstract interface Reference2ByteMap$Entry implements java.util.Map$Entry {
+
+    // ========== МЕТОДЫ ==========
+
+    public abstract byte getByteValue();
+
+    public abstract byte setValue(byte arg0);
+
+    public java.lang.Byte getValue() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.objects.Reference2ByteMap$Entry.getByteValue, java.lang.Byte.valueOf
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.Byte setValue(java.lang.Byte arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: java.lang.Byte.byteValue, it.unimi.dsi.fastutil.objects.Reference2ByteMap$Entry.setValue, java.lang.Byte.valueOf
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.Object setValue(java.lang.Object arg0) {
+        // Байткод инструкций: 5
+        // Вызовы методов: it.unimi.dsi.fastutil.objects.Reference2ByteMap$Entry.setValue
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.Object getValue() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.objects.Reference2ByteMap$Entry.getValue
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

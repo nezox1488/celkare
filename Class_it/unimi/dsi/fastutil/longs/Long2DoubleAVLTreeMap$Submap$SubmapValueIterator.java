@@ -1,0 +1,47 @@
+package it.unimi.dsi.fastutil.longs;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/longs/Long2DoubleAVLTreeMap$Submap$SubmapValueIterator.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+final class Long2DoubleAVLTreeMap$Submap$SubmapValueIterator extends it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap$SubmapIterator implements it.unimi.dsi.fastutil.doubles.DoubleListIterator {
+
+    // ========== ПОЛЯ ==========
+    final it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap this$1;
+
+    // ========== МЕТОДЫ ==========
+
+    private Long2DoubleAVLTreeMap$Submap$SubmapValueIterator(it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap arg0) {
+        // Байткод инструкций: 7
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap$SubmapIterator.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap$SubmapValueIterator.this$1
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public double nextDouble() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap$SubmapValueIterator.nextEntry
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Entry.value
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0.0;
+    }
+
+    public double previousDouble() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap$SubmapValueIterator.previousEntry
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Entry.value
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0.0;
+    }
+
+    Long2DoubleAVLTreeMap$Submap$SubmapValueIterator(it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap arg0, it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$1 arg1) {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2DoubleAVLTreeMap$Submap$SubmapValueIterator.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

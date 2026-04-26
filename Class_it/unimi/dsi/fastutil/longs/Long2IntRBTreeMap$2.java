@@ -1,0 +1,64 @@
+package it.unimi.dsi.fastutil.longs;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/longs/Long2IntRBTreeMap$2.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class Long2IntRBTreeMap$2 extends it.unimi.dsi.fastutil.ints.AbstractIntCollection {
+
+    // ========== ПОЛЯ ==========
+    final it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    Long2IntRBTreeMap$2(it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.AbstractIntCollection.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public it.unimi.dsi.fastutil.ints.IntIterator iterator() {
+        // Байткод инструкций: 7
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$ValueIterator.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public boolean contains(int arg0) {
+        // Байткод инструкций: 5
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap.containsValue
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public int size() {
+        // Байткод инструкций: 4
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$2.this$0, it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap.count
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public void clear() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap.clear
+        // Доступ к полям: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.util.Iterator iterator() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.Long2IntRBTreeMap$2.iterator
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

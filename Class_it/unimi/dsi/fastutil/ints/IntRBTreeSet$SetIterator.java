@@ -1,0 +1,126 @@
+package it.unimi.dsi.fastutil.ints;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/ints/IntRBTreeSet$SetIterator.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class IntRBTreeSet$SetIterator implements it.unimi.dsi.fastutil.ints.IntListIterator {
+
+    // ========== ПОЛЯ ==========
+    it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry prev;
+    it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry next;
+    it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry curr;
+    int index;
+    final it.unimi.dsi.fastutil.ints.IntRBTreeSet this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    IntRBTreeSet$SetIterator(it.unimi.dsi.fastutil.ints.IntRBTreeSet arg0) {
+        // Байткод инструкций: 13
+        // Вызовы методов: java.lang.Object.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.this$0, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index, it.unimi.dsi.fastutil.ints.IntRBTreeSet.firstEntry, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    IntRBTreeSet$SetIterator(it.unimi.dsi.fastutil.ints.IntRBTreeSet arg0, int arg1) {
+        // Байткод инструкций: 40
+        // Вызовы методов: java.lang.Object.<init>, it.unimi.dsi.fastutil.ints.IntRBTreeSet.locateKey, it.unimi.dsi.fastutil.ints.IntRBTreeSet.compare, it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.next, it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.prev
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.this$0, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next, it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.key, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.prev
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean hasNext() {
+        // Байткод инструкций: 9
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public boolean hasPrevious() {
+        // Байткод инструкций: 9
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.prev
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    void updateNext() {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.next
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    void updatePrevious() {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.prev
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.prev
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public int nextInt() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.nextEntry
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.key
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public int previousInt() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.previousEntry
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry.key
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry nextEntry() {
+        // Байткод инструкций: 26
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.hasNext, java.util.NoSuchElementException.<init>, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.updateNext
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.prev, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.curr, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    it.unimi.dsi.fastutil.ints.IntRBTreeSet$Entry previousEntry() {
+        // Байткод инструкций: 26
+        // Вызовы методов: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.hasPrevious, java.util.NoSuchElementException.<init>, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.updatePrevious
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.prev, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.curr, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public int nextIndex() {
+        // Байткод инструкций: 3
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public int previousIndex() {
+        // Байткод инструкций: 5
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public void remove() {
+        // Байткод инструкций: 42
+        // Вызовы методов: java.lang.IllegalStateException.<init>, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.updatePrevious, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.updateNext, it.unimi.dsi.fastutil.ints.IntRBTreeSet.remove
+        // Доступ к полям: it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.curr, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.prev, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.index, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.next, it.unimi.dsi.fastutil.ints.IntRBTreeSet$SetIterator.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

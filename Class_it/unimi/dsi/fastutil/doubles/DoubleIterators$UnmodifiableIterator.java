@@ -1,0 +1,40 @@
+package it.unimi.dsi.fastutil.doubles;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/doubles/DoubleIterators$UnmodifiableIterator.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public class DoubleIterators$UnmodifiableIterator implements it.unimi.dsi.fastutil.doubles.DoubleIterator {
+
+    // ========== ПОЛЯ ==========
+    protected final it.unimi.dsi.fastutil.doubles.DoubleIterator i;
+
+    // ========== МЕТОДЫ ==========
+
+    public DoubleIterators$UnmodifiableIterator(it.unimi.dsi.fastutil.doubles.DoubleIterator arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: java.lang.Object.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.doubles.DoubleIterators$UnmodifiableIterator.i
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean hasNext() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.doubles.DoubleIterator.hasNext
+        // Доступ к полям: it.unimi.dsi.fastutil.doubles.DoubleIterators$UnmodifiableIterator.i
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public double nextDouble() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.doubles.DoubleIterator.nextDouble
+        // Доступ к полям: it.unimi.dsi.fastutil.doubles.DoubleIterators$UnmodifiableIterator.i
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0.0;
+    }
+
+}

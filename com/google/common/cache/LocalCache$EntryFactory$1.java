@@ -1,0 +1,26 @@
+package com.google.common.cache;
+
+// Декомпилировано с демаппингом из: com/google/common/cache/LocalCache$EntryFactory$1.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+final enum LocalCache$EntryFactory$1 extends com.google.common.cache.LocalCache$EntryFactory {
+
+    // ========== МЕТОДЫ ==========
+
+    LocalCache$EntryFactory$1(java.lang.String arg0, int arg1) {
+        // Байткод инструкций: 6
+        // Вызовы методов: com.google.common.cache.LocalCache$EntryFactory.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    com.google.common.cache.LocalCache$ReferenceEntry newEntry(com.google.common.cache.LocalCache$Segment arg0, java.lang.Object arg1, int arg2, com.google.common.cache.LocalCache$ReferenceEntry arg3) {
+        // Байткод инструкций: 7
+        // Вызовы методов: com.google.common.cache.LocalCache$StrongEntry.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

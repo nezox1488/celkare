@@ -1,0 +1,31 @@
+package org.apache.logging.log4j.core.pattern;
+
+// Декомпилировано с демаппингом из: org/apache/logging/log4j/core/pattern/AbstractStyleNameConverter$Green.class
+// Версия Java: 51
+// Обфусцированные имена заменены на читаемые
+
+public final class AbstractStyleNameConverter$Green extends org.apache.logging.log4j.core.pattern.AbstractStyleNameConverter {
+
+    // ========== ПОЛЯ ==========
+    protected static final java.lang.String NAME = "green";
+
+    // ========== МЕТОДЫ ==========
+
+    public AbstractStyleNameConverter$Green(java.util.List arg0, java.lang.String arg1) {
+        // Байткод инструкций: 6
+        // Строковые константы: "green"
+        // Вызовы методов: org.apache.logging.log4j.core.pattern.AbstractStyleNameConverter.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public static org.apache.logging.log4j.core.pattern.AbstractStyleNameConverter$Green newInstance(org.apache.logging.log4j.core.config.Configuration arg0, java.lang.String[] arg1) {
+        // Байткод инструкций: 7
+        // Строковые константы: "green"
+        // Вызовы методов: org.apache.logging.log4j.core.pattern.AbstractStyleNameConverter$Green.newInstance
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

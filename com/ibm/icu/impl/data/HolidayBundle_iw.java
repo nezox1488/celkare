@@ -1,0 +1,29 @@
+package com.ibm.icu.impl.data;
+
+// Декомпилировано с демаппингом из: com/ibm/icu/impl/data/HolidayBundle_iw.class
+// Версия Java: 51
+// Обфусцированные имена заменены на читаемые
+
+public class HolidayBundle_iw extends java.util.ListResourceBundle {
+
+    // ========== ПОЛЯ ==========
+    private static final java.lang.Object[][] fContents;
+
+    // ========== МЕТОДЫ ==========
+
+    public HolidayBundle_iw() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.util.ListResourceBundle.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public synchronized java.lang.Object[][] getContents() {
+        // Байткод инструкций: 2
+        // Доступ к полям: com.ibm.icu.impl.data.HolidayBundle_iw.fContents
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

@@ -1,0 +1,50 @@
+package com.google.gson.internal.bind;
+
+// Декомпилировано с демаппингом из: com/google/gson/internal/bind/TypeAdapters$22.class
+// Версия Java: 50
+// Обфусцированные имена заменены на читаемые
+
+final class TypeAdapters$22 extends com.google.gson.TypeAdapter {
+
+    // ========== МЕТОДЫ ==========
+
+    TypeAdapters$22() {
+        // Байткод инструкций: 3
+        // Вызовы методов: com.google.gson.TypeAdapter.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.net.URI read(com.google.gson.stream.JsonReader arg0) throws java.io.IOException {
+        // Байткод инструкций: 32
+        // Строковые константы: "null"
+        // Вызовы методов: com.google.gson.stream.JsonReader.peek, com.google.gson.stream.JsonReader.nextNull, com.google.gson.stream.JsonReader.nextString, java.lang.String.equals, java.net.URI.<init>
+        // Доступ к полям: com.google.gson.stream.JsonToken.NULL
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public void write(com.google.gson.stream.JsonWriter arg0, java.net.URI arg1) throws java.io.IOException {
+        // Байткод инструкций: 12
+        // Вызовы методов: java.net.URI.toASCIIString, com.google.gson.stream.JsonWriter.value
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.lang.Object read(com.google.gson.stream.JsonReader arg0) throws java.io.IOException {
+        // Байткод инструкций: 4
+        // Вызовы методов: com.google.gson.internal.bind.TypeAdapters$22.read
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public void write(com.google.gson.stream.JsonWriter arg0, java.lang.Object arg1) throws java.io.IOException {
+        // Байткод инструкций: 6
+        // Вызовы методов: com.google.gson.internal.bind.TypeAdapters$22.write
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

@@ -1,0 +1,27 @@
+package com.ibm.icu.text;
+
+// Декомпилировано с демаппингом из: com/ibm/icu/text/NormalizationTransliterator$2.class
+// Версия Java: 51
+// Обфусцированные имена заменены на читаемые
+
+final class NormalizationTransliterator$2 implements com.ibm.icu.text.Transliterator$Factory {
+
+    // ========== МЕТОДЫ ==========
+
+    NormalizationTransliterator$2() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.lang.Object.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public com.ibm.icu.text.Transliterator getInstance(java.lang.String arg0) {
+        // Байткод инструкций: 7
+        // Строковые константы: "NFD"
+        // Вызовы методов: com.ibm.icu.text.Normalizer2.getNFDInstance, com.ibm.icu.text.NormalizationTransliterator.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

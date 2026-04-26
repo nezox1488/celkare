@@ -1,0 +1,18 @@
+package it.unimi.dsi.fastutil.longs;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/longs/AbstractLongBigListIterator.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public abstract class AbstractLongBigListIterator extends it.unimi.dsi.fastutil.longs.AbstractLongBidirectionalIterator implements it.unimi.dsi.fastutil.longs.LongBigListIterator {
+
+    // ========== МЕТОДЫ ==========
+
+    protected AbstractLongBigListIterator() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.longs.AbstractLongBidirectionalIterator.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

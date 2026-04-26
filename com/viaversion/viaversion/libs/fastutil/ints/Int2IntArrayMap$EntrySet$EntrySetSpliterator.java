@@ -1,0 +1,63 @@
+package com.viaversion.viaversion.libs.fastutil.ints;
+
+// Декомпилировано с демаппингом из: com/viaversion/viaversion/libs/fastutil/ints/Int2IntArrayMap$EntrySet$EntrySetSpliterator.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+final class Int2IntArrayMap$EntrySet$EntrySetSpliterator extends com.viaversion.viaversion.libs.fastutil.objects.ObjectSpliterators$EarlyBindingSizeIndexBasedSpliterator implements com.viaversion.viaversion.libs.fastutil.objects.ObjectSpliterator {
+
+    // ========== ПОЛЯ ==========
+    final com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet this$1;
+
+    // ========== МЕТОДЫ ==========
+
+    Int2IntArrayMap$EntrySet$EntrySetSpliterator(com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet arg0, int arg1, int arg2) {
+        // Байткод инструкций: 8
+        // Вызовы методов: com.viaversion.viaversion.libs.fastutil.objects.ObjectSpliterators$EarlyBindingSizeIndexBasedSpliterator.<init>
+        // Доступ к полям: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator.this$1
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public int characteristics() {
+        // Байткод инструкций: 2
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    protected final com.viaversion.viaversion.libs.fastutil.ints.Int2IntMap$Entry get(int arg0) {
+        // Байткод инструкций: 16
+        // Вызовы методов: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap.access$100, com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap.access$200, com.viaversion.viaversion.libs.fastutil.ints.AbstractInt2IntMap$BasicEntry.<init>
+        // Доступ к полям: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator.this$1, com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    protected final com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator makeForSplit(int arg0, int arg1) {
+        // Байткод инструкций: 8
+        // Вызовы методов: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator.<init>
+        // Доступ к полям: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator.this$1
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    protected com.viaversion.viaversion.libs.fastutil.objects.ObjectSpliterator makeForSplit(int arg0, int arg1) {
+        // Байткод инструкций: 5
+        // Вызовы методов: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator.makeForSplit
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    protected java.lang.Object get(int arg0) {
+        // Байткод инструкций: 4
+        // Вызовы методов: com.viaversion.viaversion.libs.fastutil.ints.Int2IntArrayMap$EntrySet$EntrySetSpliterator.get
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

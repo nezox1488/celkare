@@ -1,0 +1,47 @@
+package it.unimi.dsi.fastutil.shorts;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/shorts/Short2CharOpenCustomHashMap$FastEntryIterator.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class Short2CharOpenCustomHashMap$FastEntryIterator extends it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$MapIterator implements it.unimi.dsi.fastutil.objects.ObjectIterator {
+
+    // ========== ПОЛЯ ==========
+    private final it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$MapEntry entry;
+    final it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    private Short2CharOpenCustomHashMap$FastEntryIterator(it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap arg0) {
+        // Байткод инструкций: 15
+        // Вызовы методов: it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$MapIterator.<init>, it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$MapEntry.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$FastEntryIterator.this$0, it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$FastEntryIterator.entry
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$MapEntry next() {
+        // Байткод инструкций: 8
+        // Вызовы методов: it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$FastEntryIterator.nextEntry
+        // Доступ к полям: it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$FastEntryIterator.entry, it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$MapEntry.index
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.Object next() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$FastEntryIterator.next
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    Short2CharOpenCustomHashMap$FastEntryIterator(it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap arg0, it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$1 arg1) {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.shorts.Short2CharOpenCustomHashMap$FastEntryIterator.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}

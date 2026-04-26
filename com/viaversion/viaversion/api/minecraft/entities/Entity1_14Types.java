@@ -1,0 +1,219 @@
+package com.viaversion.viaversion.api.minecraft.entities;
+
+// Декомпилировано с демаппингом из: com/viaversion/viaversion/api/minecraft/entities/Entity1_14Types.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public final enum Entity1_14Types extends java.lang.Enum implements com.viaversion.viaversion.api.minecraft.entities.EntityType {
+
+    // ========== ПОЛЯ ==========
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ENTITY;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types AREA_EFFECT_CLOUD;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types END_CRYSTAL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types EVOKER_FANGS;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types EXPERIENCE_ORB;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types EYE_OF_ENDER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types FALLING_BLOCK;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types FIREWORK_ROCKET;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ITEM;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types LLAMA_SPIT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types TNT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SHULKER_BULLET;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types FISHING_BOBBER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types LIVINGENTITY;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ARMOR_STAND;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PLAYER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_INSENTIENT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ENDER_DRAGON;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_CREATURE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_AGEABLE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types VILLAGER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types WANDERING_TRADER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_ANIMAL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types DOLPHIN;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CHICKEN;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types COW;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types MOOSHROOM;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PANDA;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PIG;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types POLAR_BEAR;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types RABBIT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SHEEP;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types TURTLE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types FOX;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_TAMEABLE_ANIMAL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CAT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types OCELOT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types WOLF;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_PARROT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PARROT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_HORSE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CHESTED_HORSE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types DONKEY;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types MULE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types LLAMA;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types TRADER_LLAMA;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types HORSE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SKELETON_HORSE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ZOMBIE_HORSE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_GOLEM;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SNOW_GOLEM;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types IRON_GOLEM;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SHULKER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_FISHES;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types COD;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PUFFERFISH;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SALMON;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types TROPICAL_FISH;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_MONSTER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types BLAZE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CREEPER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ENDERMITE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ENDERMAN;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types GIANT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SILVERFISH;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types VEX;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types WITCH;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types WITHER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types RAVAGER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_ILLAGER_BASE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_EVO_ILLU_ILLAGER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types EVOKER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ILLUSIONER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types VINDICATOR;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PILLAGER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_SKELETON;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SKELETON;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types STRAY;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types WITHER_SKELETON;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types GUARDIAN;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ELDER_GUARDIAN;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SPIDER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CAVE_SPIDER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ZOMBIE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types DROWNED;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types HUSK;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ZOMBIE_PIGMAN;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ZOMBIE_VILLAGER;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_FLYING;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types GHAST;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PHANTOM;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_AMBIENT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types BAT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_WATERMOB;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SQUID;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SLIME;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types MAGMA_CUBE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_HANGING;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types LEASH_KNOT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ITEM_FRAME;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PAINTING;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_LIGHTNING;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types LIGHTNING_BOLT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_ARROW;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ARROW;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SPECTRAL_ARROW;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types TRIDENT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ABSTRACT_FIREBALL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types DRAGON_FIREBALL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types FIREBALL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SMALL_FIREBALL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types WITHER_SKULL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types PROJECTILE_ABSTRACT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SNOWBALL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types ENDER_PEARL;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types EGG;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types POTION;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types EXPERIENCE_BOTTLE;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types MINECART_ABSTRACT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CHESTED_MINECART_ABSTRACT;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types CHEST_MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types HOPPER_MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types FURNACE_MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types COMMAND_BLOCK_MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types TNT_MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types SPAWNER_MINECART;
+    public static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types BOAT;
+    private static final com.viaversion.viaversion.api.minecraft.entities.EntityType[] TYPES;
+    private final int field4;
+    private final com.viaversion.viaversion.api.minecraft.entities.EntityType parent;
+    private static final com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types[] $VALUES;
+
+    // ========== МЕТОДЫ ==========
+
+    public static com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types[] values() {
+        // Байткод инструкций: 4
+        // Вызовы методов: [Lcom.viaversion.viaversion.api.minecraft.entities.Entity1_14Types;.clone
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.$VALUES
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public static com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types valueOf(java.lang.String arg0) {
+        // Байткод инструкций: 5
+        // Вызовы методов: java.lang.Enum.valueOf
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    private Entity1_14Types(java.lang.String arg0, int arg1, int arg2) {
+        // Байткод инструкций: 11
+        // Вызовы методов: java.lang.Enum.<init>
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.id, com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.parent
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    private Entity1_14Types(java.lang.String arg0, int arg1, int arg2, com.viaversion.viaversion.api.minecraft.entities.EntityType arg3) {
+        // Байткод инструкций: 11
+        // Вызовы методов: java.lang.Enum.<init>
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.id, com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.parent
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public int getId() {
+        // Байткод инструкций: 3
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.id
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public com.viaversion.viaversion.api.minecraft.entities.EntityType getParent() {
+        // Байткод инструкций: 3
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.parent
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.String identifier() {
+        // Байткод инструкций: 4
+        // Вызовы методов: java.lang.UnsupportedOperationException.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public boolean isAbstractType() {
+        // Байткод инструкций: 10
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.id
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public static com.viaversion.viaversion.api.minecraft.entities.EntityType getTypeFromId(int arg0) {
+        // Байткод инструкций: 5
+        // Вызовы методов: com.viaversion.viaversion.util.EntityTypeUtil.getTypeFromId
+        // Доступ к полям: com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.TYPES, com.viaversion.viaversion.api.minecraft.entities.Entity1_14Types.ENTITY
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

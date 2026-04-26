@@ -1,0 +1,42 @@
+package com.google.gson.internal.bind;
+
+// Декомпилировано с демаппингом из: com/google/gson/internal/bind/TypeAdapters$32.class
+// Версия Java: 50
+// Обфусцированные имена заменены на читаемые
+
+final class TypeAdapters$32 implements com.google.gson.TypeAdapterFactory {
+
+    // ========== ПОЛЯ ==========
+    final java.lang.Class val$type;
+    final com.google.gson.TypeAdapter val$typeAdapter;
+
+    // ========== МЕТОДЫ ==========
+
+    TypeAdapters$32(java.lang.Class arg0, com.google.gson.TypeAdapter arg1) {
+        // Байткод инструкций: 9
+        // Вызовы методов: java.lang.Object.<init>
+        // Доступ к полям: com.google.gson.internal.bind.TypeAdapters$32.val$type, com.google.gson.internal.bind.TypeAdapters$32.val$typeAdapter
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public com.google.gson.TypeAdapter create(com.google.gson.Gson arg0, com.google.gson.reflect.TypeToken arg1) {
+        // Байткод инструкций: 12
+        // Вызовы методов: com.google.gson.reflect.TypeToken.getRawType
+        // Доступ к полям: com.google.gson.internal.bind.TypeAdapters$32.val$type, com.google.gson.internal.bind.TypeAdapters$32.val$typeAdapter
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public java.lang.String toString() {
+        // Байткод инструкций: 18
+        // Строковые константы: "Factory[type=", ",adapter=", "]"
+        // Вызовы методов: java.lang.StringBuilder.<init>, java.lang.StringBuilder.append, java.lang.Class.getName, java.lang.StringBuilder.toString
+        // Доступ к полям: com.google.gson.internal.bind.TypeAdapters$32.val$type, com.google.gson.internal.bind.TypeAdapters$32.val$typeAdapter
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

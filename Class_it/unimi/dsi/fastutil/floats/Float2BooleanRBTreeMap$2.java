@@ -1,0 +1,64 @@
+package it.unimi.dsi.fastutil.floats;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/floats/Float2BooleanRBTreeMap$2.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+class Float2BooleanRBTreeMap$2 extends it.unimi.dsi.fastutil.booleans.AbstractBooleanCollection {
+
+    // ========== ПОЛЯ ==========
+    final it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap this$0;
+
+    // ========== МЕТОДЫ ==========
+
+    Float2BooleanRBTreeMap$2(it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap arg0) {
+        // Байткод инструкций: 6
+        // Вызовы методов: it.unimi.dsi.fastutil.booleans.AbstractBooleanCollection.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public it.unimi.dsi.fastutil.booleans.BooleanIterator iterator() {
+        // Байткод инструкций: 7
+        // Вызовы методов: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$ValueIterator.<init>
+        // Доступ к полям: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public boolean contains(boolean arg0) {
+        // Байткод инструкций: 5
+        // Вызовы методов: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap.containsValue
+        // Доступ к полям: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public int size() {
+        // Байткод инструкций: 4
+        // Доступ к полям: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$2.this$0, it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap.count
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public void clear() {
+        // Байткод инструкций: 4
+        // Вызовы методов: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap.clear
+        // Доступ к полям: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$2.this$0
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.util.Iterator iterator() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.floats.Float2BooleanRBTreeMap$2.iterator
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

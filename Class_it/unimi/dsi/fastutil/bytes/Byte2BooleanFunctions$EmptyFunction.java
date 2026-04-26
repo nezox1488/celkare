@@ -1,0 +1,101 @@
+package it.unimi.dsi.fastutil.bytes;
+
+// Декомпилировано с демаппингом из: it/unimi/dsi/fastutil/bytes/Byte2BooleanFunctions$EmptyFunction.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public class Byte2BooleanFunctions$EmptyFunction extends it.unimi.dsi.fastutil.bytes.AbstractByte2BooleanFunction implements java.io.Serializable, java.lang.Cloneable {
+
+    // ========== ПОЛЯ ==========
+    private static final long serialVersionUID = -7046029254386353129;
+
+    // ========== МЕТОДЫ ==========
+
+    protected Byte2BooleanFunctions$EmptyFunction() {
+        // Байткод инструкций: 3
+        // Вызовы методов: it.unimi.dsi.fastutil.bytes.AbstractByte2BooleanFunction.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public boolean get(byte arg0) {
+        // Байткод инструкций: 2
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public boolean containsKey(byte arg0) {
+        // Байткод инструкций: 2
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public boolean defaultReturnValue() {
+        // Байткод инструкций: 2
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public void defaultReturnValue(boolean arg0) {
+        // Байткод инструкций: 4
+        // Вызовы методов: java.lang.UnsupportedOperationException.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public int size() {
+        // Байткод инструкций: 2
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public void clear() {
+        // Байткод инструкций: 1
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+    public java.lang.Object clone() {
+        // Байткод инструкций: 2
+        // Доступ к полям: it.unimi.dsi.fastutil.bytes.Byte2BooleanFunctions.EMPTY_FUNCTION
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    public int hashCode() {
+        // Байткод инструкций: 2
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return 0;
+    }
+
+    public boolean equals(java.lang.Object arg0) {
+        // Байткод инструкций: 16
+        // Вызовы методов: it.unimi.dsi.fastutil.Function.size
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return false;
+    }
+
+    public java.lang.String toString() {
+        // Байткод инструкций: 2
+        // Строковые константы: "{}"
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+    private java.lang.Object readResolve() {
+        // Байткод инструкций: 2
+        // Доступ к полям: it.unimi.dsi.fastutil.bytes.Byte2BooleanFunctions.EMPTY_FUNCTION
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+        return null;
+    }
+
+}

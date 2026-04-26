@@ -1,0 +1,24 @@
+package com.viaversion.viaversion.api.type.types.version;
+
+// Декомпилировано с демаппингом из: com/viaversion/viaversion/api/type/types/version/Types1_19_3.class
+// Версия Java: 52
+// Обфусцированные имена заменены на читаемые
+
+public final class Types1_19_3 {
+
+    // ========== ПОЛЯ ==========
+    public static final com.viaversion.viaversion.api.type.types.minecraft.ParticleType PARTICLE;
+    public static final com.viaversion.viaversion.api.minecraft.metadata.types.MetaTypes1_19_3 META_TYPES;
+    public static final com.viaversion.viaversion.api.type.Type METADATA;
+    public static final com.viaversion.viaversion.api.type.Type METADATA_LIST;
+
+    // ========== МЕТОДЫ ==========
+
+    public Types1_19_3() {
+        // Байткод инструкций: 3
+        // Вызовы методов: java.lang.Object.<init>
+        // ПРИМЕЧАНИЕ: Для полной декомпиляции используйте JD-GUI или CFR
+        // Этот декомпилятор показывает структуру и метаданные
+    }
+
+}
